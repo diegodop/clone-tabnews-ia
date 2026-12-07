@@ -1,0 +1,11 @@
+.next/
+out/
+build/
+node_modules/
+next-env.d.ts
+*.tsbuildinfo
+public/
+
+# Vendored skill packages (not project source)
+.agents/
+skills-lock.json
