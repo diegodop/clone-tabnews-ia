@@ -39,7 +39,7 @@ export default function Home() {
       <ConfettiEffect />
       <main className="flex max-w-xl flex-col items-center gap-6">
         <h1 className="text-3xl font-semibold leading-tight tracking-tight text-black sm:text-4xl dark:text-zinc-50">
-          Em construção
+          Quebrado de propósito para testar o CI
         </h1>
         <p className="text-lg leading-8 text-zinc-600 dark:text-zinc-400">
           Estamos neste exato momento reconstruindo o TabNews, um lugar na
